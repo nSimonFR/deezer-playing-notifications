@@ -16,6 +16,10 @@
   "dependencies": {
     "@xmpp/client": "^0.11.1",
     "@xmpp/debug": "^0.11.0",
-    "axios": "^0.19.2"
+    "axios": "^0.34.0"
+  },
+  "resolutions": {
+    "ws": "^7.5.15",
+    "cipher-base": "^1.0.7"
   }
 }
